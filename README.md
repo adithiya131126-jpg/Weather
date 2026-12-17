@@ -82,3 +82,5 @@ that day's marker if you want it to retry.
 | Gmail rejected the login | Use an App Password, not your normal password |
 | SMTP connection failed | Check internet; a firewall or office network may block port 587 |
 | Weather fetch failed | Open https://open-meteo.com in a browser to check connectivity |
+
+# Weather
